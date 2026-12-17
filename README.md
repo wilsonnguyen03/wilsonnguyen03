@@ -22,9 +22,9 @@ A reverse image search pipeline that tracks how media spreads online across soci
 
 **[LLM Power Query](https://github.com/wilsonnguyen03/LLM-Power-Query-Application)**
 
-A fully local retrieval-augmented generation (RAG) system for querying long documents, built so that nothing ever leaves your machine. Ingests PDFs and HTML, cleans and chunks them into overlapping passages, embeds each chunk with a sentence-transformer model, and indexes them in a FAISS vector store for sub-second similarity search. At query time it retrieves the top-k most relevant passages, assembles them into a grounded prompt, and generates an answer with a local instruction-tuned language model, returning the source passages alongside the answer so every claim can be traced back to the document. Includes a Streamlit interface for drag-and-drop PDF upload and a retrieval evaluation notebook measuring Recall@k.
+A fully local retrieval-augmented QA system for long PDFs, so no document ever leaves your machine. Combines dense (FAISS) and BM25 keyword search, reranks candidates with a cross-encoder, and uses an extractive reader to return a short answer with its page number and source passages. It declines to answer when nothing relevant is found. Evaluated on a 329-page NASA Apollo history with my own question sets: **82% accuracy on a dev set and 91% on a held-out set, up from 26% for the first version.** Reranking raised Recall@1 from 0.55 to 0.94, and the system correctly declined all 14 unanswerable questions. Includes a Streamlit interface and a reproducible evaluation script.
 
-`Python` `FAISS` `Sentence-Transformers` `Hugging Face Transformers` `Streamlit` `PyPDF2`
+`Python` `FAISS` `BM25` `Sentence-Transformers` `Hugging Face Transformers` `PyMuPDF` `Streamlit`
 
 ---
 
