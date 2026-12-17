@@ -36,6 +36,12 @@ A Pokémon-inspired study timer that turns productive study sessions into an adv
 
 `Electron` `React` `TypeScript`
 
+**[TruthLens Dashboard](https://github.com/wilsonnguyen03/TruthLens)** · [Live Demo](https://truthlensfrontenddemo.vercel.app)
+
+The analyst dashboard for the Automated Provenance Media Monitoring (APMM) misinformation-detection system. It turns detection pipeline output into six interactive panels: authenticity verdict, detection model breakdown, source intent and bias, propagation map, traction over time, and tampering evidence. For video, a FastAPI backend runs an uploaded clip through the APMM deepfake pipeline and returns frame-level results, which the dashboard syncs to playback with face overlays. Explanations for each panel stream in over server-sent events, with optional support for any OpenAI-compatible LLM. Panels can be dragged, expanded and exported as a PDF report. I designed the dashboard and integrated the pipeline; the detection models were developed by the wider research team. Text and image panels currently use sample data, and the live demo runs a sample image with pre-computed results.
+
+`React` `Vite` `JavaScript` `Tailwind CSS` `Chart.js` `Leaflet` `dnd-kit` `MediaPipe` `FastAPI` `Vercel`
+
 **[BouldR](https://github.com/wilsonnguyen03/BoulderingWithFriends)** · *In progress*
 
 A mobile app for sharing bouldering workouts and climbs with friends or publicly, using computer vision to detect climbing holds from wall photos.
