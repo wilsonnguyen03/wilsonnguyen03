@@ -4,8 +4,6 @@ Computer Science & Data Science @ UQ · ML Major · Brisbane, AU
 
 [LinkedIn](https://www.linkedin.com/in/wilson-nguyen-b6b838266/) · [Email](mailto:nguyenwilson03@gmail.com)
 
-I build things with data. I'm interested in machine learning, applied AI, and turning data into tools and insights people actually use. Currently working toward ML Engineer and Data Scientist roles.
-
 ---
 
 ### 🤖 ML, Data Science & AI
