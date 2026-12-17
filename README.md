@@ -16,10 +16,9 @@ An end-to-end MLOps system that forecasts Australian electricity spot prices and
 
 **[APMM Image Reverse Search](https://github.com/wilsonnguyen03/APMM-Image-Reverse-Search)**
 
-A reverse image search pipeline that tracks how media spreads online across social platforms and news articles. Feeds propagation data into the wider APMM misinformation-detection system, where it is processed and surfaced on an analysis dashboard.
+The web retrieval module of the APMM misinformation-detection system. Given one image, it finds where the image appears online and how it spread. It combines Google Vision and Google Lens reverse image search with Apify scrapers for Twitter/X, Instagram, Facebook, TikTok and Reddit. It then crawls every hit with Playwright, saving the HTML and a screenshot as evidence. Each page is scored for relevance using keyword matching, OCR of the screenshot and a perceptual-hash comparison against the original image. Results are assembled into a propagation tree (`cascade.json`), validated against the downstream graph schema and enriched with geolocation. The downstream system consumes the tree to build a graph for analysis. Includes an interactive report with a timeline, world map, platform breakdown and propagation tree. [**Live example**](https://wilsonnguyen03.github.io/APMM-Image-Reverse-Search/): one run found 76 pages across 8 countries, with the image confirmed visually on 17 of them.
 
-`Python`
-
+`Python` `Playwright` `Tesseract OCR` `Pillow` `imagehash` `SerpAPI` `Apify` `Docker`
 **[LLM Power Query](https://github.com/wilsonnguyen03/LLM-Power-Query-Application)**
 
 A fully local retrieval-augmented QA system for long PDFs, so no document ever leaves your machine. Combines dense (FAISS) and BM25 keyword search, reranks candidates with a cross-encoder, and uses an extractive reader to return a short answer with its page number and source passages. It declines to answer when nothing relevant is found. Evaluated on a 329-page NASA Apollo history with my own question sets: **82% accuracy on a dev set and 91% on a held-out set, up from 26% for the first version.** Reranking raised Recall@1 from 0.55 to 0.94, and the system correctly declined all 14 unanswerable questions. Includes a Streamlit interface and a reproducible evaluation script.
