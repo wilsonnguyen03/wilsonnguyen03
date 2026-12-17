@@ -6,37 +6,37 @@ Computer Science & Data Science @ UQ · ML Major · Brisbane, AU
 
 ---
 
-### 🤖 ML, Data Science & AI
+### ML, Data Science & AI
 
-**[Energy-Cloud-MLOps](https://github.com/wilsonnguyen03/Energy-Cloud-MLops)** · 🚧 *In progress*
+**[Energy-Cloud-MLOps](https://github.com/wilsonnguyen03/Energy-Cloud-MLops)** · *In progress*
 
 An end-to-end MLOps system that forecasts Australian electricity spot prices and simulates battery arbitrage against those forecasts. Ingests 5-minute dispatch prices from the National Electricity Market on an hourly schedule into a cloud Postgres database, retrains a LightGBM forecaster nightly, and promotes a challenger model to production only when it beats the reigning champion on held-out data. Currently beats a persistence baseline by 12% MAE on a year of South Australian prices.
 
 `Python` `Postgres` `LightGBM` `MLflow` `AWS S3` `GitHub Actions`
 
-**[APMM Image Reverse Search](https://github.com/wilsonnguyen03/APMM-Image-Reverse-Search)**
+**[APMM Image Reverse Search](https://github.com/wilsonnguyen03/APMM-Image-Reverse-Search)** · [Live Demo](https://wilsonnguyen03.github.io/APMM-Image-Reverse-Search/)
 
-The web retrieval module of the APMM misinformation-detection system. Given one image, it finds where the image appears online and how it spread. It combines Google Vision and Google Lens reverse image search with Apify scrapers for Twitter/X, Instagram, Facebook, TikTok and Reddit. It then crawls every hit with Playwright, saving the HTML and a screenshot as evidence. Each page is scored for relevance using keyword matching, OCR of the screenshot and a perceptual-hash comparison against the original image. Results are assembled into a propagation tree (`cascade.json`), validated against the downstream graph schema and enriched with geolocation. The downstream system consumes the tree to build a graph for analysis. Includes an interactive report with a timeline, world map, platform breakdown and propagation tree. [**Live example**](https://wilsonnguyen03.github.io/APMM-Image-Reverse-Search/): one run found 76 pages across 8 countries, with the image confirmed visually on 17 of them.
+The web retrieval module of the APMM misinformation-detection system. Given one image, it finds where the image appears online and how it spread. It combines Google Vision and Google Lens reverse image search with Apify scrapers for Twitter/X, Instagram, Facebook, TikTok and Reddit. It then crawls every hit with Playwright, saving the HTML and a screenshot as evidence. Each page is scored for relevance using keyword matching, OCR of the screenshot and a perceptual-hash comparison against the original image. Results are assembled into a propagation tree (`cascade.json`), validated against the downstream graph schema and enriched with geolocation. The downstream system consumes the tree to build a graph for analysis. Includes an interactive report with a timeline, world map, platform breakdown and propagation tree. The run shown in the live demo found 76 pages across 8 countries, with the image confirmed visually on 17 of them.
 
 `Python` `Playwright` `Tesseract OCR` `Pillow` `imagehash` `SerpAPI` `Apify` `Docker`
 
 **[LLM Power Query](https://github.com/wilsonnguyen03/LLM-Power-Query-Application)**
 
-A fully local retrieval-augmented QA system for long PDFs, so no document ever leaves your machine. Combines dense (FAISS) and BM25 keyword search, reranks candidates with a cross-encoder, and uses an extractive reader to return a short answer with its page number and source passages. It declines to answer when nothing relevant is found. Evaluated on a 329-page NASA Apollo history with my own question sets: **82% accuracy on a dev set and 91% on a held-out set, up from 26% for the first version.** Reranking raised Recall@1 from 0.55 to 0.94, and the system correctly declined all 14 unanswerable questions. Includes a Streamlit interface and a reproducible evaluation script.
+A fully local retrieval-augmented QA system for long PDFs, so no document ever leaves your machine. Combines dense (FAISS) and BM25 keyword search, reranks candidates with a cross-encoder, and uses an extractive reader to return a short answer with its page number and source passages. It declines to answer when nothing relevant is found. Evaluated on a 329-page NASA Apollo history with my own question sets: 82% accuracy on a dev set and 91% on a held-out set, up from 26% for the first version. Reranking raised Recall@1 from 0.55 to 0.94, and the system correctly declined all 14 unanswerable questions. Includes a Streamlit interface and a reproducible evaluation script.
 
 `Python` `FAISS` `BM25` `Sentence-Transformers` `Hugging Face Transformers` `PyMuPDF` `Streamlit`
 
 ---
 
-### 📱 App Development
+### App Development
 
-**[PokéStudy](https://github.com/wilsonnguyen03/PokeStudy)** · 🌐 [Live Demo](https://pokework.vercel.app/)
+**[PokéStudy](https://github.com/wilsonnguyen03/PokeStudy)** · [Live Demo](https://pokework.vercel.app/)
 
 A Pokémon-inspired study timer that turns productive study sessions into an adventure. Focus sessions earn your Pokémon XP, trigger encounters with wild Pokémon, and help you progress through gym battles across five regions.
 
 `Electron` `React` `TypeScript`
 
-**[BouldR](https://github.com/wilsonnguyen03/BoulderingWithFriends)** · 🚧 *In progress*
+**[BouldR](https://github.com/wilsonnguyen03/BoulderingWithFriends)** · *In progress*
 
 A mobile app for sharing bouldering workouts and climbs with friends or publicly, using computer vision to detect climbing holds from wall photos.
 
