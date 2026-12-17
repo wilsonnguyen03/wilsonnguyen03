@@ -22,9 +22,9 @@ A reverse image search pipeline that tracks how media spreads online across soci
 
 **[LLM Power Query](https://github.com/wilsonnguyen03/LLM-Power-Query-Application)**
 
-A local LLM-powered retrieval and summarisation system for querying large documents, running entirely on your own machine without sending anything to a third-party API.
+A fully local retrieval-augmented generation (RAG) system for querying long documents, built so that nothing ever leaves your machine. Ingests PDFs and HTML, cleans and chunks them into overlapping passages, embeds each chunk with a sentence-transformer model, and indexes them in a FAISS vector store for sub-second similarity search. At query time it retrieves the top-k most relevant passages, assembles them into a grounded prompt, and generates an answer with a local instruction-tuned language model, returning the source passages alongside the answer so every claim can be traced back to the document. Includes a Streamlit interface for drag-and-drop PDF upload and a retrieval evaluation notebook measuring Recall@k.
 
-`Python` `Jupyter`
+`Python` `FAISS` `Sentence-Transformers` `Hugging Face Transformers` `Streamlit` `PyPDF2`
 
 ---
 
