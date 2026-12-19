@@ -8,11 +8,11 @@ Computer Science & Data Science @ UQ · ML Major · Brisbane, AU
 
 ### ML, Data Science & AI
 
-**[Energy-Cloud-MLOps](https://github.com/wilsonnguyen03/Energy-Cloud-MLops)** · *In progress*
+**[Energy-Cloud-MLOps](https://github.com/wilsonnguyen03/Energy-Cloud-MLops)** · [Live Dashboard](https://energy-cloud-mlops-g7h6eqp8dbck7djdmzfslv.streamlit.app/)
 
-An end-to-end MLOps system that forecasts Australian electricity spot prices and simulates battery arbitrage against those forecasts. Ingests 5-minute dispatch prices from the National Electricity Market on an hourly schedule into a cloud Postgres database, retrains a LightGBM forecaster nightly, and promotes a challenger model to production only when it beats the reigning champion on held-out data. Currently beats a persistence baseline by 12% MAE on a year of South Australian prices.
+An end-to-end MLOps system that forecasts Australian electricity spot prices and simulates battery arbitrage against those forecasts. Ingests 5-minute dispatch prices from the National Electricity Market hourly into a cloud Postgres database, retrains a LightGBM forecaster nightly, and promotes a challenger to production only when it re-scores better than the reigning champion on the same held-out data. Beats a persistence baseline by 12% MAE on a year of South Australian prices. A simulated 2 MWh battery dispatched against the forecasts was then backtested against a clock-based benchmark, which won by 2.2%; the repository documents why rather than tuning until the model came out ahead. Running unattended since November with no data gaps, 25 tests on every push, and a live Streamlit dashboard reading through a read-only database role.
 
-`Python` `Postgres` `LightGBM` `MLflow` `AWS S3` `GitHub Actions`
+`Python` `Postgres` `LightGBM` `MLflow` `AWS S3` `GitHub Actions` `Streamlit` `pytest`
 
 **[APMM Image Reverse Search](https://github.com/wilsonnguyen03/APMM-Image-Reverse-Search)** · [Live Demo](https://wilsonnguyen03.github.io/APMM-Image-Reverse-Search/)
 
