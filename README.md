@@ -20,7 +20,7 @@ The web retrieval module of the Automated Provenance Media Monitoring (APMM) mis
 
 `Python` `Playwright` `Tesseract OCR` `Pillow` `imagehash` `SerpAPI` `Apify` `Docker`
 
-**[LLM Power Query](https://github.com/wilsonnguyen03/LLM-Power-Query-Application)**
+**[LLM Query (RAG)](https://github.com/wilsonnguyen03/LLM-Power-Query-Application)**
 
 A fully local retrieval-augmented QA system for long PDFs, so no document ever leaves your machine. Combines dense (FAISS) and BM25 keyword search, reranks candidates with a cross-encoder, and uses an extractive reader to return a short answer with its page number and source passages. It declines to answer when nothing relevant is found. Evaluated on a 329-page NASA Apollo history with my own question sets: 82% accuracy on a dev set and 91% on a held-out set, up from 26% for the first version. Reranking raised Recall@1 from 0.55 to 0.94, and the system correctly declined all 14 unanswerable questions. Includes a Streamlit interface and a reproducible evaluation script.
 
